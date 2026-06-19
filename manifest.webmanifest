@@ -1,0 +1,36 @@
+{
+  "name": "Diario Botanico",
+  "short_name": "DiarioBotanico",
+  "description": "La mia fantastica applicazione web, ora PWA installabile.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#0c0f1d",
+  "theme_color": "#446eff",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
